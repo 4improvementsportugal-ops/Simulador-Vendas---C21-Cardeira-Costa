@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>O seu diagnóstico | Century 21 Cardeira &amp; Costa</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;1,9..144,300;1,9..144,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<!-- ========================================================
+  INTEGRACOES: SUBSTITUIR ANTES DE PUBLICAR
+  PIXEL_ID      → ID do Meta Pixel deste cliente
+  WEBHOOK_URL   → URL do webhook GoHighLevel deste cliente
+  CHAVE_UNICA   → chave única deste projeto (igual à do index.html)
+  NOME_ORIGEM   → nome da origem no webhook
+  PREFIXO_PAIS  → 351
+  LOGO_URL      → logótipo oficial (base64 embutido; vazio = sigla C21)
+  WHATSAPP      → só dígitos, ex: 351912345678
+  TELEFONE      → ex: +351912345678
+======================================================== -->
+<script>
+  var PIXEL_ID            = 'PIXEL_ID_AQUI';
+  var WEBHOOK_URL         = 'WEBHOOK_URL_AQUI';
+  var NOME_ORIGEM         = 'Century 21 Cardeira e Costa: Diagnóstico de Venda';
+  var PREFIXO_PAIS        = '351';
+  var CHAVE_UNICA         = 'diag_c21cc_venda';
+  var CHAVE_CONSENTIMENTO = CHAVE_UNICA + '_cookies';
+  var MARCA               = 'Century 21 Cardeira & Costa';
+  /* Logótipo oficial embutido em base64: não depende de alojamento externo.
+     LOGO_URL         → versão dourada (fundos claros)
+     LOGO_URL_ESCURO  → versão grafite, usada no cabeçalho dourado */
+  var LOGO_URL            = 'data:image/png;base64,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';
+  var LOGO_URL_ESCURO     = 'data:image/png;base64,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';
+  var WHATSAPP            = '';
+  var TELEFONE            = '';
+  var INSTAGRAM           = 'https://www.instagram.com/century21.cardeiraecosta/';
+  var PIXEL_ATIVO   = PIXEL_ID.indexOf('AQUI') === -1;
+  var WEBHOOK_ATIVO = WEBHOOK_URL.indexOf('AQUI') === -1;
+
+  function carregarPixel() {
+    if (!PIXEL_ATIVO || window.fbq) return;
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+    n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}
+    (window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', PIXEL_ID);
+    fbq('track', 'PageView');
+  }
+  function temConsentimento() {
+    try { return localStorage.getItem(CHAVE_CONSENTIMENTO) === 'aceite'; }
+    catch(e) { return false; }
+  }
+</script>
+
+<!-- ========================================================
+  GUARDA DE SESSAO: CORRE ANTES DE QUALQUER PIXEL
+  Sem dados de diagnóstico → volta ao index e NÃO carrega o pixel.
+  Assim, bots, previews de link e acessos diretos a /resultado
+  não geram conversões fantasma.
+======================================================== -->
+<script>
+  var DADOS = null;
+  try { DADOS = JSON.parse(sessionStorage.getItem(CHAVE_UNICA) || 'null'); } catch(e) {}
+
+  if (!DADOS || !DADOS.A || !DADOS.D) {
+    window.location.replace('index.html');
+  } else if (temConsentimento()) {
+    var CHAVE_PV = CHAVE_UNICA + '_pv';
+    var jaContou = false;
+    try { jaContou = sessionStorage.getItem(CHAVE_PV) === '1'; } catch(e) {}
+    if (!jaContou) {
+      try { sessionStorage.setItem(CHAVE_PV, '1'); } catch(e) {}
+      carregarPixel();
+    }
+  }
+  /* NUNCA disparar 'Lead' nesta página. */
+</script>
+
+<style>
+:root{
+  --principal:#cbb183;
+  --destaque:#343437;
+  --fundo:#ebe6e4;
+  --texto:#343437;
+  --verde:#1a7a4a;
+  --terracota:#b85c38;
+  --vermelho:#c0392b;
+  --branco:#ffffff;
+  --linha:rgba(52,52,55,.14);
+  --suave:rgba(52,52,55,.62);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+  font-family:'Inter',system-ui,-apple-system,sans-serif;
+  background:var(--fundo);color:var(--texto);font-size:16px;line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:760px;margin:0 auto;padding:0 22px}
+
+/* ---------- cabeçalho ---------- */
+.topo{background:var(--principal);color:var(--destaque);padding:30px 0 40px}
+.marca{display:flex;align-items:center;gap:12px;margin-bottom:30px}
+.marca img{height:34px;width:auto;display:block}
+.sigla{
+  width:42px;height:42px;background:var(--destaque);color:var(--principal);
+  display:flex;align-items:center;justify-content:center;
+  font-family:'Fraunces',serif;font-weight:600;font-size:16px;
+}
+.marca-nome{font-size:11px;letter-spacing:2.4px;text-transform:uppercase;font-weight:600;opacity:.8}
+.eyebrow{font-size:11px;letter-spacing:3px;text-transform:uppercase;font-weight:600;opacity:.75;margin-bottom:14px}
+.janela{font-family:'Fraunces',Georgia,serif;font-weight:400;font-size:clamp(34px,8vw,58px);line-height:1.05;letter-spacing:-.5px}
+.janela-rot{font-size:13.5px;font-weight:500;letter-spacing:.4px;margin-bottom:6px;opacity:.8}
+.nota{font-family:'Fraunces',serif;font-style:italic;font-weight:300;font-size:19px;margin-top:14px;line-height:1.35}
+.aviso{font-size:12px;font-weight:300;margin-top:22px;padding-top:16px;border-top:1px solid rgba(52,52,55,.22);opacity:.8}
+
+/* ---------- secções ---------- */
+section.bloco{padding:44px 0 0}
+h2{font-family:'Fraunces',serif;font-weight:400;font-size:24px;line-height:1.2;margin-bottom:6px}
+.sub{font-size:13.5px;color:var(--suave);font-weight:300;margin-bottom:22px}
+.cartao{background:var(--branco);padding:26px 24px;box-shadow:0 16px 44px rgba(52,52,55,.07)}
+
+/* ---------- eixos ---------- */
+.eixo{margin-bottom:24px}
+.eixo:last-child{margin-bottom:0}
+.eixo-top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:9px}
+.eixo-nome{font-size:14.5px;font-weight:500}
+.eixo-val{font-family:'Fraunces',serif;font-size:19px;font-weight:600}
+.trilho{height:8px;background:var(--fundo)}
+.trilho i{display:block;height:100%;width:0;transition:width 1.1s cubic-bezier(.22,.61,.36,1)}
+.eixo-desc{font-size:12.5px;color:var(--suave);font-weight:300;margin-top:9px}
+
+/* ---------- checklist ---------- */
+.doc{display:flex;gap:14px;padding:16px 0;border-bottom:1px solid var(--linha)}
+.doc:last-child{border-bottom:0;padding-bottom:0}
+.doc:first-child{padding-top:0}
+.marcaico{
+  flex:0 0 26px;height:26px;display:flex;align-items:center;justify-content:center;
+  font-size:14px;font-weight:600;color:var(--branco);
+}
+.ok{background:var(--verde)}
+.ko{background:var(--terracota)}
+.doc-nome{font-size:15px;font-weight:500}
+.doc-onde{font-size:12.5px;color:var(--suave);font-weight:300;margin-top:3px}
+.bloqueia{
+  display:inline-block;margin-top:8px;font-size:10px;letter-spacing:1.6px;text-transform:uppercase;
+  font-weight:600;background:var(--terracota);color:var(--branco);padding:4px 9px;
+}
+
+/* ---------- travões ---------- */
+.travao{display:flex;gap:14px;padding:16px 0;border-bottom:1px solid var(--linha)}
+.travao:last-child{border-bottom:0;padding-bottom:0}
+.travao:first-child{padding-top:0}
+.tnum{
+  flex:0 0 26px;height:26px;background:var(--terracota);color:var(--branco);
+  display:flex;align-items:center;justify-content:center;
+  font-family:'Fraunces',serif;font-size:13px;font-weight:600;
+}
+.travao p{font-size:14.5px;font-weight:300;line-height:1.5}
+.tudo-bem{background:rgba(26,122,74,.09);border-left:3px solid var(--verde);padding:20px 22px}
+.tudo-bem strong{display:block;font-family:'Fraunces',serif;font-weight:600;font-size:17px;color:var(--verde);margin-bottom:6px}
+.tudo-bem span{font-size:14px;font-weight:300}
+
+/* ---------- passos ---------- */
+.passo{display:flex;gap:14px;padding:18px 0;border-bottom:1px solid var(--linha)}
+.passo:last-child{border-bottom:0;padding-bottom:0}
+.passo:first-child{padding-top:0}
+.pnum{
+  flex:0 0 26px;height:26px;background:var(--principal);color:var(--destaque);
+  display:flex;align-items:center;justify-content:center;
+  font-family:'Fraunces',serif;font-size:13px;font-weight:600;
+}
+.passo-nome{font-size:15px;font-weight:500}
+.passo-desc{font-size:13px;color:var(--suave);font-weight:300;margin-top:4px;line-height:1.5}
+
+/* ---------- cta ---------- */
+.cta{background:var(--principal);color:var(--destaque);margin-top:48px;padding:44px 0 46px}
+.cta h2{margin-bottom:10px}
+.cta p{font-size:14.5px;font-weight:300;margin-bottom:24px;max-width:52ch}
+.bts{display:flex;flex-direction:column;gap:11px}
+.bt{
+  display:block;text-align:center;text-decoration:none;font-size:15px;font-weight:600;
+  letter-spacing:.3px;padding:17px 24px;transition:background .2s;
+}
+.bt-1{background:var(--destaque);color:var(--branco)}
+.bt-1:hover{background:#1f1f21}
+.bt-2{background:transparent;color:var(--destaque);border:1px solid rgba(52,52,55,.35)}
+.bt-2:hover{background:rgba(52,52,55,.07)}
+.insta{display:inline-block;margin-top:22px;font-size:13px;color:var(--destaque);opacity:.75;text-decoration:underline}
+.rodape{padding:26px 0 40px;font-size:12px;color:var(--suave);font-weight:300;text-align:center}
+a:focus-visible,button:focus-visible{outline:2px solid var(--destaque);outline-offset:2px}
+
+@media(min-width:640px){
+  .bts{flex-direction:row}
+  .bt{flex:1}
+  .cartao{padding:32px 30px}
+  h2{font-size:27px}
+}
+@media(prefers-reduced-motion:reduce){
+  .trilho i{transition:none}
+}
+</style>
+</head>
+<body>
+
+<header class="topo">
+  <div class="wrap">
+    <div class="marca" id="marca"></div>
+    <p class="eyebrow" id="eyebrow">O seu diagnóstico</p>
+    <p class="janela-rot">Tempo estimado até vender</p>
+    <h1 class="janela" id="janela"></h1>
+    <p class="nota" id="nota"></p>
+    <p class="aviso">Estimativa indicativa. Não substitui uma avaliação presencial.</p>
+  </div>
+</header>
+
+<main>
+  <section class="bloco">
+    <div class="wrap">
+      <h2>Os dois eixos do seu diagnóstico</h2>
+      <p class="sub">É a combinação destes dois eixos que define a janela de tempo acima.</p>
+      <div class="cartao">
+        <div class="eixo">
+          <div class="eixo-top"><span class="eixo-nome">Documentação</span><span class="eixo-val" id="v-doc"></span></div>
+          <div class="trilho"><i id="b-doc"></i></div>
+          <p class="eixo-desc">Documentos obrigatórios e encargos registados sobre o imóvel.</p>
+        </div>
+        <div class="eixo">
+          <div class="eixo-top"><span class="eixo-nome">Estado e prontidão</span><span class="eixo-val" id="v-est"></span></div>
+          <div class="trilho"><i id="b-est"></i></div>
+          <p class="eixo-desc">Ocupação do imóvel, histórico no mercado e urgência da venda.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bloco">
+    <div class="wrap">
+      <h2>Checklist de documentos</h2>
+      <p class="sub" id="sub-docs"></p>
+      <div class="cartao" id="lista-docs"></div>
+    </div>
+  </section>
+
+  <section class="bloco">
+    <div class="wrap">
+      <h2>O que está a travar a sua venda</h2>
+      <p class="sub" id="sub-travoes"></p>
+      <div id="caixa-travoes"></div>
+    </div>
+  </section>
+
+  <section class="bloco">
+    <div class="wrap">
+      <h2>O que fazer a seguir</h2>
+      <p class="sub">Pela ordem que faz sentido no seu caso concreto.</p>
+      <div class="cartao" id="lista-passos"></div>
+    </div>
+  </section>
+</main>
+
+<section class="cta">
+  <div class="wrap">
+    <h2 id="cta-titulo">Falemos sobre a sua venda</h2>
+    <p id="cta-texto"></p>
+    <div class="bts" id="bts"></div>
+    <a class="insta" id="insta" target="_blank" rel="noopener">Ver o nosso trabalho no Instagram</a>
+  </div>
+</section>
+
+<footer class="rodape">
+  <div class="wrap">Century 21 Cardeira &amp; Costa · Diagnóstico gerado a partir das respostas que nos deu.</div>
+</footer>
+
+<script>
+(function(){
+  if (!DADOS || !DADOS.A || !DADOS.D) return;
+  var A = DADOS.A, D = DADOS.D;
+
+  /* ---------- logo e nome ---------- */
+  var marca = document.getElementById('marca');
+  var LOGO_CABECALHO = LOGO_URL_ESCURO || LOGO_URL;
+  marca.innerHTML = LOGO_CABECALHO
+    ? '<img src="'+LOGO_CABECALHO+'" alt="'+MARCA+'">'
+    : '<span class="sigla">C21</span><span class="marca-nome">Cardeira &amp; Costa</span>';
+
+  function esc(s){
+    return String(s == null ? '' : s)
+      .replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')
+      .replace(/"/g,'&quot;');
+  }
+
+  var primeiro = (A.nome || '').trim().split(/\s+/)[0] || '';
+  document.getElementById('eyebrow').textContent = primeiro ? ('O seu diagnóstico · ' + primeiro) : 'O seu diagnóstico';
+  document.getElementById('janela').textContent = D.tempo;
+  document.getElementById('nota').textContent = D.nota;
+
+  /* ---------- eixos ---------- */
+  function cor(v){ return v >= 70 ? 'var(--verde)' : (v >= 45 ? 'var(--terracota)' : 'var(--vermelho)'); }
+  document.getElementById('v-doc').textContent = D.documentacao + '%';
+  document.getElementById('v-est').textContent = D.estado + '%';
+  document.getElementById('v-doc').style.color = cor(D.documentacao);
+  document.getElementById('v-est').style.color = cor(D.estado);
+  var bDoc = document.getElementById('b-doc'), bEst = document.getElementById('b-est');
+  bDoc.style.background = cor(D.documentacao);
+  bEst.style.background = cor(D.estado);
+  setTimeout(function(){
+    bDoc.style.width = D.documentacao + '%';
+    bEst.style.width = D.estado + '%';
+  }, 200);
+
+  /* ---------- checklist ---------- */
+  var ONDE = {
+    'Caderneta predial': 'Pede se no Portal das Finanças ou num Serviço de Finanças.',
+    'Certidão permanente do registo': 'Pede se no Registo Predial ou online, em predialonline.pt.',
+    'Licença de utilização': 'Pede se na Câmara Municipal do concelho do imóvel.',
+    'Certificado energético': 'Emitido por um perito qualificado registado na ADENE.'
+  };
+  var DOCS = ['Caderneta predial','Certidão permanente do registo','Licença de utilização','Certificado energético'];
+  var tem = D.docsTem || [], falta = D.docsFalta || [];
+
+  document.getElementById('sub-docs').textContent = falta.length
+    ? (falta.length === 1 ? 'Falta lhe 1 documento.' : 'Faltam lhe ' + falta.length + ' documentos.')
+    : 'Tem tudo.';
+
+  var htmlDocs = '';
+  DOCS.forEach(function(d){
+    var ok = tem.indexOf(d) > -1;
+    htmlDocs += '<div class="doc">'
+      + '<span class="marcaico ' + (ok ? 'ok' : 'ko') + '" aria-hidden="true">' + (ok ? '&#10003;' : '&#10007;') + '</span>'
+      + '<div><div class="doc-nome">' + esc(d) + '</div>'
+      + '<div class="doc-onde">' + esc(ONDE[d]) + '</div>'
+      + (!ok && d === 'Certificado energético' ? '<span class="bloqueia">Bloqueia o anúncio</span>' : '')
+      + '</div></div>';
+  });
+  document.getElementById('lista-docs').innerHTML = htmlDocs;
+
+  /* ---------- travões ---------- */
+  var travoes = D.travoes || [];
+  var subT = document.getElementById('sub-travoes');
+  var caixa = document.getElementById('caixa-travoes');
+  if (travoes.length) {
+    subT.textContent = travoes.length === 1
+      ? 'Identificámos 1 ponto crítico nas suas respostas.'
+      : 'Identificámos ' + travoes.length + ' pontos críticos nas suas respostas.';
+    var htmlT = '<div class="cartao">';
+    travoes.forEach(function(t, i){
+      htmlT += '<div class="travao"><span class="tnum" aria-hidden="true">' + (i+1) + '</span><p>' + esc(t) + '</p></div>';
+    });
+    caixa.innerHTML = htmlT + '</div>';
+  } else {
+    subT.textContent = 'Nada nas suas respostas indica um bloqueio à venda.';
+    caixa.innerHTML = '<div class="tudo-bem"><strong>Sem travões identificados</strong>'
+      + '<span>Não encontrámos obstáculos legais nem documentais. A partir daqui, o que define o tempo de venda é o preço e a forma como o imóvel é apresentado ao mercado.</span></div>';
+  }
+
+  /* ---------- próximos passos ---------- */
+  var passos = [];
+  if (falta.indexOf('Certificado energético') > -1) {
+    passos.push(['Obter o certificado energético',
+      'É obrigatório por lei para publicar o anúncio. Contacte um perito qualificado.']);
+  }
+  if (falta.filter(function(d){ return d !== 'Certificado energético'; }).length) {
+    passos.push(['Reunir os restantes documentos',
+      'Peça a caderneta predial nas Finanças, a certidão permanente no Registo Predial e a licença de utilização na Câmara.']);
+  }
+  passos.push(['Fazer uma avaliação profissional',
+    'O preço é o fator que mais determina o tempo de venda.']);
+  if (A.ocupacao === 'Está arrendado') {
+    passos.push(['Definir estratégia com o inquilino',
+      'O inquilino tem direito de preferência e as visitas têm de ser combinadas.']);
+  }
+  passos.push(['Preparar a casa para as visitas',
+    'Home staging: arrumação, pintura e fotografia profissional.']);
+
+  var htmlP = '';
+  passos.forEach(function(p, i){
+    htmlP += '<div class="passo"><span class="pnum" aria-hidden="true">' + (i+1) + '</span>'
+      + '<div><div class="passo-nome">' + esc(p[0]) + '</div>'
+      + '<div class="passo-desc">' + esc(p[1]) + '</div></div></div>';
+  });
+  document.getElementById('lista-passos').innerHTML = htmlP;
+
+  /* ---------- CTA ---------- */
+  var desc = (A.tipo || 'imóvel');
+  if (A.tipologia) desc += ' ' + A.tipologia;
+  if (A.localizacao) desc += ' em ' + A.localizacao;
+
+  document.getElementById('cta-texto').textContent =
+    'Um consultor da ' + MARCA + ' pode rever este diagnóstico consigo, confirmar o que falta e traçar o caminho mais curto até à escritura. Sem custo e sem compromisso.';
+
+  var msg = 'Olá! Fiz o diagnóstico de venda no vosso site.'
+    + ' Sou ' + (A.nome || '') + '.'
+    + ' Tenho um ' + desc + '.'
+    + ' O resultado indicou ' + D.tempo + ' até vender.'
+    + ' Gostava de falar sobre os próximos passos.';
+
+  var bts = document.getElementById('bts');
+  var htmlB = '';
+  if (WHATSAPP) {
+    htmlB += '<a class="bt bt-1" target="_blank" rel="noopener" href="https://wa.me/'
+      + WHATSAPP + '?text=' + encodeURIComponent(msg) + '">Falar por WhatsApp</a>';
+  }
+  if (TELEFONE) {
+    htmlB += '<a class="bt bt-2" href="tel:' + TELEFONE + '">Ligar agora</a>';
+  }
+  if (!htmlB) {
+    htmlB = '<a class="bt bt-1" href="' + INSTAGRAM + '" target="_blank" rel="noopener">Falar connosco</a>';
+    console.warn('WHATSAPP e TELEFONE por preencher no bloco de configuração.');
+  }
+  bts.innerHTML = htmlB;
+
+  var insta = document.getElementById('insta');
+  if (INSTAGRAM) insta.href = INSTAGRAM; else insta.style.display = 'none';
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,772 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diagnóstico de Venda | Century 21 Cardeira &amp; Costa</title>
+<meta name="description" content="Saiba em três minutos quanto tempo o seu imóvel vai demorar a vender e o que ainda falta resolver antes de o pôr no mercado.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;1,9..144,300;1,9..144,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<!-- ========================================================
+  INTEGRACOES: SUBSTITUIR ANTES DE PUBLICAR
+  PIXEL_ID      → ID do Meta Pixel deste cliente
+  WEBHOOK_URL   → URL do webhook GoHighLevel deste cliente
+  CHAVE_UNICA   → chave única deste projeto
+  NOME_ORIGEM   → nome da origem no webhook
+  PREFIXO_PAIS  → 351
+  LOGO_URL      → logótipo oficial (base64 embutido; vazio = sigla C21)
+  WHATSAPP      → só dígitos, ex: 351912345678
+  TELEFONE      → ex: +351912345678
+======================================================== -->
+<script>
+  var PIXEL_ID            = 'PIXEL_ID_AQUI';
+  var WEBHOOK_URL         = 'WEBHOOK_URL_AQUI';
+  var NOME_ORIGEM         = 'Century 21 Cardeira e Costa: Diagnóstico de Venda';
+  var PREFIXO_PAIS        = '351';
+  var CHAVE_UNICA         = 'diag_c21cc_venda';
+  var CHAVE_CONSENTIMENTO = CHAVE_UNICA + '_cookies';
+  var MARCA               = 'Century 21 Cardeira & Costa';
+  /* Logótipo oficial embutido em base64: não depende de alojamento externo. */
+  var LOGO_URL            = 'data:image/png;base64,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';
+  var WHATSAPP            = '';
+  var TELEFONE            = '';
+  var INSTAGRAM           = 'https://www.instagram.com/century21.cardeiraecosta/';
+  var POLITICA_URL        = '';
+  var PIXEL_ATIVO   = PIXEL_ID.indexOf('AQUI') === -1;
+  var WEBHOOK_ATIVO = WEBHOOK_URL.indexOf('AQUI') === -1;
+
+  function carregarPixel() {
+    if (!PIXEL_ATIVO || window.fbq) return;
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+    n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}
+    (window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', PIXEL_ID);
+    fbq('track', 'PageView');
+  }
+  function temConsentimento() {
+    try { return localStorage.getItem(CHAVE_CONSENTIMENTO) === 'aceite'; }
+    catch(e) { return false; }
+  }
+  if (temConsentimento()) carregarPixel();
+</script>
+
+<style>
+:root{
+  --principal:#cbb183;
+  --destaque:#343437;
+  --fundo:#ebe6e4;
+  --texto:#343437;
+  --verde:#1a7a4a;
+  --terracota:#b85c38;
+  --vermelho:#c0392b;
+  --branco:#ffffff;
+  --linha:rgba(52,52,55,.14);
+  --suave:rgba(52,52,55,.62);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Inter',system-ui,-apple-system,sans-serif;
+  background:var(--fundo);color:var(--texto);
+  font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+
+/* ---------- topo ---------- */
+.topo{padding:26px 0 0}
+.marca{display:flex;align-items:center;gap:12px}
+.marca img{height:34px;width:auto;display:block}
+.sigla{
+  width:44px;height:44px;background:var(--principal);color:var(--destaque);
+  display:flex;align-items:center;justify-content:center;
+  font-family:'Fraunces',serif;font-weight:600;font-size:17px;letter-spacing:.5px;
+}
+.marca-nome{font-size:12px;letter-spacing:2.4px;text-transform:uppercase;color:var(--suave);font-weight:500}
+
+/* ---------- hero ---------- */
+.hero{padding:52px 0 66px}
+.hero-grelha{display:grid;grid-template-columns:1fr;gap:38px;align-items:center}
+.etiqueta{
+  display:inline-block;font-size:11px;letter-spacing:3px;text-transform:uppercase;
+  font-weight:600;color:var(--destaque);background:var(--principal);
+  padding:7px 14px;margin-bottom:22px;
+}
+h1{
+  font-family:'Fraunces',Georgia,serif;font-weight:400;
+  font-size:clamp(31px,6.2vw,52px);line-height:1.12;letter-spacing:-.5px;
+}
+.italico{
+  font-family:'Fraunces',Georgia,serif;font-style:italic;font-weight:300;
+  font-size:clamp(19px,3.6vw,27px);line-height:1.35;color:var(--suave);
+  margin-top:16px;
+}
+.apoio{margin-top:22px;font-size:16.5px;font-weight:300;max-width:52ch;color:rgba(52,52,55,.86)}
+.btn{
+  font-family:'Inter',sans-serif;font-size:15px;font-weight:600;letter-spacing:.3px;
+  background:var(--destaque);color:var(--branco);border:0;cursor:pointer;
+  padding:17px 30px;margin-top:30px;transition:background .2s,transform .2s;
+  display:inline-block;
+}
+.btn:hover{background:#1f1f21}
+.btn:active{transform:translateY(1px)}
+.btn:disabled{opacity:.6;cursor:default}
+.selos{display:flex;flex-wrap:wrap;gap:10px 20px;margin-top:24px;font-size:12.5px;color:var(--suave);letter-spacing:.4px}
+.selos span{display:flex;align-items:center;gap:7px}
+.pt{width:5px;height:5px;background:var(--principal);border-radius:50%;display:inline-block}
+.painel{
+  background:var(--branco);border-top:4px solid var(--principal);
+  padding:34px 30px;box-shadow:0 24px 60px rgba(52,52,55,.09);
+}
+.painel h3{font-family:'Fraunces',serif;font-weight:400;font-size:21px;margin-bottom:20px}
+.painel ul{list-style:none;display:grid;gap:15px}
+.painel li{display:flex;gap:12px;font-size:14.5px;font-weight:300;line-height:1.5}
+.num{
+  flex:0 0 24px;height:24px;background:var(--fundo);color:var(--destaque);
+  display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:600;
+  font-family:'Fraunces',serif;
+}
+
+/* ---------- quiz ---------- */
+.quiz{display:none;padding-bottom:80px}
+.quiz.ativo{display:block}
+.cartao{
+  background:var(--branco);padding:34px 26px 30px;
+  box-shadow:0 24px 60px rgba(52,52,55,.09);max-width:720px;margin:0 auto;
+}
+.barra{height:3px;background:var(--linha);margin-bottom:12px}
+.barra i{display:block;height:100%;background:var(--principal);width:25%;transition:width .35s ease}
+.contador{font-size:11px;letter-spacing:2.4px;text-transform:uppercase;color:var(--suave);font-weight:500;margin-bottom:26px}
+.passo{display:none}
+.passo.ativo{display:block}
+.passo-t{font-family:'Fraunces',serif;font-weight:400;font-size:26px;line-height:1.2;margin-bottom:26px}
+.campo{margin-bottom:26px}
+.campo.oculto{display:none}
+.rot{font-size:14.5px;font-weight:500;margin-bottom:11px;display:block}
+.aux{font-size:12.5px;color:var(--suave);font-weight:300;margin:-6px 0 11px}
+.opts{display:grid;gap:9px}
+.grid2{grid-template-columns:repeat(2,1fr)}
+.grid4{grid-template-columns:repeat(4,1fr)}
+.opt{
+  font-family:'Inter',sans-serif;font-size:14.5px;font-weight:400;text-align:left;
+  background:var(--branco);border:1px solid var(--linha);color:var(--texto);
+  padding:14px 15px;cursor:pointer;transition:border-color .16s,background .16s;
+  width:100%;line-height:1.35;
+}
+.grid4 .opt{text-align:center;padding:14px 6px}
+.opt:hover{border-color:var(--principal)}
+.opt.sel{border-color:var(--destaque);background:rgba(203,177,131,.18);font-weight:500}
+.opt:focus-visible,input:focus-visible,select:focus-visible,button:focus-visible{outline:2px solid var(--destaque);outline-offset:2px}
+input[type=text],input[type=tel],input[type=email],select{
+  font-family:'Inter',sans-serif;font-size:15px;color:var(--texto);background:var(--branco);
+  border:1px solid var(--linha);padding:14px 15px;width:100%;
+}
+select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--suave) 50%),linear-gradient(135deg,var(--suave) 50%,transparent 50%);background-position:calc(100% - 20px) 22px,calc(100% - 15px) 22px;background-size:5px 5px,5px 5px;background-repeat:no-repeat}
+.msg{display:none;font-size:12.5px;color:#e53935;margin-top:8px;font-weight:500}
+.campo.erro .msg{display:block}
+.campo.erro input,.campo.erro select{border-color:#e53935;background:#fff5f5}
+.campo.erro .opt{border-color:#e53935;background:#fff5f5}
+.check{display:flex;gap:11px;align-items:flex-start;font-size:13.5px;font-weight:300;line-height:1.5;cursor:pointer}
+.check input{width:18px;height:18px;flex:0 0 18px;margin-top:2px;accent-color:var(--destaque)}
+.campo.erro .check{color:#e53935}
+.acoes{display:flex;gap:12px;margin-top:32px;align-items:center}
+.voltar{
+  font-family:'Inter',sans-serif;font-size:14px;font-weight:500;background:none;border:0;
+  color:var(--suave);cursor:pointer;padding:16px 4px;
+}
+.voltar:hover{color:var(--texto)}
+.avancar{
+  flex:1;font-family:'Inter',sans-serif;font-size:15px;font-weight:600;letter-spacing:.3px;
+  background:var(--principal);color:var(--destaque);border:0;padding:17px 24px;cursor:pointer;
+  transition:filter .2s;
+}
+.avancar:hover{filter:brightness(.95)}
+.avancar:disabled{opacity:.65;cursor:default}
+.priv{font-size:12px;color:var(--suave);font-weight:300;margin-top:18px;text-align:center}
+
+/* ---------- banner ---------- */
+.cookies{
+  position:fixed;left:0;right:0;bottom:0;background:var(--destaque);color:#f4f2f0;
+  padding:18px 22px;z-index:60;display:none;
+}
+.cookies.ver{display:block}
+.cookies-in{max-width:1080px;margin:0 auto;display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between}
+.cookies p{font-size:13px;font-weight:300;line-height:1.5;max-width:62ch}
+.cookies-bt{display:flex;gap:10px;flex:0 0 auto}
+.cookies button{
+  font-family:'Inter',sans-serif;font-size:13px;font-weight:600;padding:11px 20px;
+  border:0;cursor:pointer;
+}
+.aceitar{background:var(--principal);color:var(--destaque)}
+.recusar{background:transparent;color:#f4f2f0;border:1px solid rgba(244,242,240,.4)}
+
+.rodape{padding:26px 0 40px;font-size:12px;color:var(--suave);font-weight:300;text-align:center}
+
+@media(min-width:900px){
+  .hero{padding:66px 0 84px}
+  .hero-grelha{grid-template-columns:1.15fr .85fr;gap:56px}
+  .cartao{padding:44px 44px 38px}
+  .passo-t{font-size:29px}
+}
+@media(max-width:400px){
+  .grid4{grid-template-columns:repeat(2,1fr)}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{transition:none!important}
+}
+</style>
+</head>
+<body>
+
+<header class="topo">
+  <div class="wrap">
+    <div class="marca" id="marca"></div>
+  </div>
+</header>
+
+<section class="hero" id="hero">
+  <div class="wrap hero-grelha">
+    <div>
+      <span class="etiqueta">Diagnóstico de venda · Gratuito</span>
+      <h1>Quanto tempo está disposto a esperar por um comprador?</h1>
+      <p class="italico">Há casas que se vendem em semanas. Outras ficam a envelhecer nos portais.</p>
+      <p class="apoio">A diferença raramente está no imóvel. Está na preparação com que ele chega ao mercado. Responda a algumas perguntas e receba uma estimativa do tempo até vender, a lista dos documentos que lhe faltam e o que resolver primeiro para vender com segurança.</p>
+      <button class="btn" id="comecar">Iniciar o meu diagnóstico</button>
+      <div class="selos">
+        <span><i class="pt"></i>3 minutos</span>
+        <span><i class="pt"></i>Sem compromisso</span>
+        <span><i class="pt"></i>Resultado imediato</span>
+      </div>
+    </div>
+    <aside class="painel">
+      <h3>O que vai receber</h3>
+      <ul>
+        <li><span class="num">1</span><span>Uma janela de tempo realista até à venda do seu imóvel.</span></li>
+        <li><span class="num">2</span><span>A leitura de dois eixos: documentação e prontidão do imóvel.</span></li>
+        <li><span class="num">3</span><span>A checklist dos quatro documentos obrigatórios, com o que já tem e o que falta.</span></li>
+        <li><span class="num">4</span><span>Os travões concretos que estão a atrasar a sua venda.</span></li>
+      </ul>
+    </aside>
+  </div>
+</section>
+
+<section class="quiz" id="quiz">
+  <div class="wrap">
+    <div class="cartao">
+      <div class="barra"><i id="progresso"></i></div>
+      <div class="contador" id="contador">Passo 1 de 4</div>
+
+      <!-- PASSO 1 -->
+      <div class="passo ativo" data-passo="1">
+        <h2 class="passo-t">Comecemos pelo imóvel</h2>
+
+        <div class="campo" id="c-tipo" data-campo="tipo">
+          <span class="rot" id="r-tipo">Que tipo de imóvel pretende vender?</span>
+          <div class="opts grid2" role="group" aria-labelledby="r-tipo">
+            <button type="button" class="opt" data-v="Apartamento">Apartamento</button>
+            <button type="button" class="opt" data-v="Moradia">Moradia</button>
+            <button type="button" class="opt" data-v="Terreno">Terreno</button>
+            <button type="button" class="opt" data-v="Outro">Outro</button>
+          </div>
+          <div class="msg" role="alert">Escolha o tipo de imóvel.</div>
+        </div>
+
+        <div class="campo" id="c-tipologia" data-campo="tipologia">
+          <span class="rot" id="r-tipologia">Qual é a tipologia?</span>
+          <div class="opts grid4" role="group" aria-labelledby="r-tipologia">
+            <button type="button" class="opt" data-v="T0/T1">T0/T1</button>
+            <button type="button" class="opt" data-v="T2">T2</button>
+            <button type="button" class="opt" data-v="T3">T3</button>
+            <button type="button" class="opt" data-v="T4+">T4+</button>
+          </div>
+          <div class="msg" role="alert">Escolha a tipologia.</div>
+        </div>
+
+        <div class="campo" id="c-localizacao" data-campo="localizacao">
+          <label class="rot" for="localizacao">Onde fica o imóvel?</label>
+          <p class="aux">Indique o concelho e a freguesia.</p>
+          <input type="text" id="localizacao" autocomplete="off" placeholder="Ex.: Torres Vedras, Santa Maria">
+          <div class="msg" role="alert">Indique o concelho e a freguesia.</div>
+        </div>
+      </div>
+
+      <!-- PASSO 2 -->
+      <div class="passo" data-passo="2">
+        <h2 class="passo-t">O que já tem em mãos</h2>
+
+        <div class="campo" id="c-documentos" data-campo="documentos" data-multi="1">
+          <span class="rot" id="r-documentos">Que documentos já tem?</span>
+          <p class="aux">Selecione todos os que já estão na sua posse.</p>
+          <div class="opts" role="group" aria-labelledby="r-documentos">
+            <button type="button" class="opt" data-v="Caderneta predial">Caderneta predial</button>
+            <button type="button" class="opt" data-v="Certidão permanente do registo">Certidão permanente do registo</button>
+            <button type="button" class="opt" data-v="Licença de utilização">Licença de utilização</button>
+            <button type="button" class="opt" data-v="Certificado energético">Certificado energético</button>
+            <button type="button" class="opt" data-v="Nenhum / não sei" data-excl="1">Nenhum / não sei</button>
+          </div>
+          <div class="msg" role="alert">Selecione pelo menos uma opção.</div>
+        </div>
+
+        <div class="campo" id="c-encargos" data-campo="encargos">
+          <span class="rot" id="r-encargos">O imóvel tem algum encargo?</span>
+          <div class="opts" role="group" aria-labelledby="r-encargos">
+            <button type="button" class="opt" data-v="Não, está livre">Não, está livre</button>
+            <button type="button" class="opt" data-v="Hipoteca / crédito">Hipoteca / crédito</button>
+            <button type="button" class="opt" data-v="Penhora / processo">Penhora / processo</button>
+            <button type="button" class="opt" data-v="Usufruto">Usufruto</button>
+            <button type="button" class="opt" data-v="Não sei">Não sei</button>
+          </div>
+          <div class="msg" role="alert">Escolha uma opção.</div>
+        </div>
+      </div>
+
+      <!-- PASSO 3 -->
+      <div class="passo" data-passo="3">
+        <h2 class="passo-t">Ajude nos a perceber a sua situação</h2>
+
+        <div class="campo" id="c-motivo" data-campo="motivo">
+          <label class="rot" for="motivo">Por que motivo pretende vender?</label>
+          <select id="motivo">
+            <option value="">Selecione uma opção</option>
+            <option>Vou mudar de casa</option>
+            <option>Recebi uma herança</option>
+            <option>Quero rentabilizar o investimento</option>
+            <option>Mudança de vida</option>
+            <option>Vou emigrar</option>
+            <option>Outro</option>
+          </select>
+          <div class="msg" role="alert">Escolha o motivo da venda.</div>
+        </div>
+
+        <div class="campo" id="c-prazo" data-campo="prazo">
+          <span class="rot" id="r-prazo">Com que urgência quer vender?</span>
+          <div class="opts" role="group" aria-labelledby="r-prazo">
+            <button type="button" class="opt" data-v="O mais rápido possível">O mais rápido possível</button>
+            <button type="button" class="opt" data-v="Até 3 meses">Até 3 meses</button>
+            <button type="button" class="opt" data-v="3 a 6 meses">3 a 6 meses</button>
+            <button type="button" class="opt" data-v="Mais de 6 meses">Mais de 6 meses</button>
+            <button type="button" class="opt" data-v="Estou só a explorar a ideia">Estou só a explorar a ideia</button>
+          </div>
+          <div class="msg" role="alert">Escolha uma opção.</div>
+        </div>
+
+        <div class="campo" id="c-ocupacao" data-campo="ocupacao">
+          <span class="rot" id="r-ocupacao">Estado atual do imóvel</span>
+          <div class="opts grid2" role="group" aria-labelledby="r-ocupacao">
+            <button type="button" class="opt" data-v="Vivo lá">Vivo lá</button>
+            <button type="button" class="opt" data-v="Está vazio">Está vazio</button>
+            <button type="button" class="opt" data-v="Está arrendado">Está arrendado</button>
+            <button type="button" class="opt" data-v="Uso ocasional">Uso ocasional</button>
+          </div>
+          <div class="msg" role="alert">Escolha uma opção.</div>
+        </div>
+
+        <div class="campo" id="c-mercado" data-campo="jaNoMercado">
+          <span class="rot" id="r-mercado">Já está à venda?</span>
+          <div class="opts" role="group" aria-labelledby="r-mercado">
+            <button type="button" class="opt" data-v="Não, ainda não">Não, ainda não</button>
+            <button type="button" class="opt" data-v="Sim, em exclusivo">Sim, em exclusivo</button>
+            <button type="button" class="opt" data-v="Sim, sem exclusivo">Sim, sem exclusivo</button>
+            <button type="button" class="opt" data-v="Sim, por conta própria">Sim, por conta própria</button>
+          </div>
+          <div class="msg" role="alert">Escolha uma opção.</div>
+        </div>
+
+        <div class="campo oculto" id="c-tempo" data-campo="tempoNoMercado">
+          <label class="rot" for="tempoNoMercado">Há quanto tempo está no mercado?</label>
+          <select id="tempoNoMercado">
+            <option value="">Selecione uma opção</option>
+            <option>Menos de 1 mês</option>
+            <option>1 a 3 meses</option>
+            <option>3 a 6 meses</option>
+            <option>Mais de 6 meses</option>
+          </select>
+          <div class="msg" role="alert">Indique há quanto tempo está no mercado.</div>
+        </div>
+      </div>
+
+      <!-- PASSO 4 -->
+      <div class="passo" data-passo="4">
+        <h2 class="passo-t">Receber o seu diagnóstico</h2>
+
+        <div class="campo" id="c-nome" data-campo="nome">
+          <label class="rot" for="nome">Nome completo</label>
+          <input type="text" id="nome" autocomplete="name" placeholder="O seu nome completo">
+          <div class="msg" role="alert">Indique o nome completo.</div>
+        </div>
+
+        <div class="campo" id="c-tel" data-campo="tel">
+          <label class="rot" for="tel">Telemóvel</label>
+          <input type="tel" id="tel" autocomplete="tel" inputmode="tel" placeholder="912 345 678">
+          <div class="msg" role="alert">Indique um telemóvel válido.</div>
+        </div>
+
+        <div class="campo" id="c-email" data-campo="email">
+          <label class="rot" for="email">Email</label>
+          <input type="email" id="email" autocomplete="email" placeholder="nome@email.com">
+          <div class="msg" role="alert">Indique um email válido.</div>
+        </div>
+
+        <div class="campo" id="c-consent">
+          <label class="check" for="consent">
+            <input type="checkbox" id="consent">
+            <span id="txt-consent">Autorizo a Century 21 Cardeira &amp; Costa a contactar me sobre o meu diagnóstico.</span>
+          </label>
+          <div class="msg" role="alert">É necessário autorizar o contacto para receber o diagnóstico.</div>
+        </div>
+      </div>
+
+      <div class="acoes">
+        <button type="button" class="voltar" id="voltar" style="display:none">Voltar</button>
+        <button type="button" class="avancar" id="avancar">Continuar</button>
+      </div>
+      <p class="priv">Os seus dados servem apenas para lhe entregar este diagnóstico e para o contacto de acompanhamento.</p>
+    </div>
+  </div>
+</section>
+
+<footer class="rodape">
+  <div class="wrap">Century 21 Cardeira &amp; Costa · Diagnóstico indicativo, não substitui uma avaliação presencial.</div>
+</footer>
+
+<div class="cookies" id="cookies">
+  <div class="cookies-in">
+    <p>Usamos cookies de publicidade para medir os resultados das nossas campanhas. Pode recusar e continuar a fazer o diagnóstico normalmente.</p>
+    <div class="cookies-bt">
+      <button class="recusar" id="recusar">Recusar</button>
+      <button class="aceitar" id="aceitar">Aceitar</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var A = { documentos: [] };
+  var passo = 1, aEnviar = false;
+
+  /* ---------- logo ---------- */
+  var marca = document.getElementById('marca');
+  marca.innerHTML = LOGO_URL
+    ? '<img src="'+LOGO_URL+'" alt="'+MARCA+'">'
+    : '<span class="sigla">C21</span><span class="marca-nome">Cardeira &amp; Costa</span>';
+
+  /* ---------- política de privacidade ---------- */
+  if (POLITICA_URL) {
+    document.getElementById('txt-consent').innerHTML =
+      'Autorizo a ' + MARCA + ' a contactar me sobre o meu diagnóstico e li a ' +
+      '<a href="'+POLITICA_URL+'" target="_blank" rel="noopener">política de privacidade</a>.';
+  }
+
+  /* ---------- banner de consentimento ---------- */
+  var banner = document.getElementById('cookies');
+  function escolhaFeita(){
+    try { return localStorage.getItem(CHAVE_CONSENTIMENTO) !== null; } catch(e){ return false; }
+  }
+  if (!escolhaFeita()) banner.classList.add('ver');
+  document.getElementById('aceitar').addEventListener('click', function(){
+    try { localStorage.setItem(CHAVE_CONSENTIMENTO, 'aceite'); } catch(e){}
+    banner.classList.remove('ver');
+    carregarPixel();
+  });
+  document.getElementById('recusar').addEventListener('click', function(){
+    try { localStorage.setItem(CHAVE_CONSENTIMENTO, 'recusado'); } catch(e){}
+    banner.classList.remove('ver');
+  });
+
+  /* ---------- navegação ---------- */
+  var quiz = document.getElementById('quiz');
+  document.getElementById('comecar').addEventListener('click', function(){
+    quiz.classList.add('ativo');
+    quiz.scrollIntoView({ behavior:'smooth', block:'start' });
+  });
+
+  function mostrarPasso(n, semScroll){
+    passo = n;
+    Array.prototype.forEach.call(document.querySelectorAll('.passo'), function(p){
+      p.classList.toggle('ativo', p.getAttribute('data-passo') === String(n));
+    });
+    document.getElementById('progresso').style.width = (n*25) + '%';
+    document.getElementById('contador').textContent = 'Passo ' + n + ' de 4';
+    document.getElementById('voltar').style.display = n > 1 ? 'block' : 'none';
+    document.getElementById('avancar').textContent = n === 4 ? 'Ver o meu diagnóstico' : 'Continuar';
+    if (!semScroll) quiz.scrollIntoView({ behavior:'smooth', block:'start' });
+  }
+
+  /* ---------- seleção de opções ---------- */
+  document.addEventListener('click', function(e){
+    var b = e.target.closest && e.target.closest('.opt');
+    if (!b) return;
+    var campo = b.closest('.campo');
+    var nome  = campo.getAttribute('data-campo');
+    var v     = b.getAttribute('data-v');
+
+    if (campo.getAttribute('data-multi')) {
+      var arr = A[nome] || [];
+      var excEl = campo.querySelector('.opt[data-excl]');
+      var exc = excEl ? excEl.getAttribute('data-v') : null;
+      if (b.getAttribute('data-excl')) {
+        arr = (arr.indexOf(v) > -1) ? [] : [v];
+      } else {
+        arr = arr.filter(function(x){ return x !== exc; });
+        var i = arr.indexOf(v);
+        if (i > -1) arr.splice(i,1); else arr.push(v);
+      }
+      A[nome] = arr;
+      Array.prototype.forEach.call(campo.querySelectorAll('.opt'), function(o){
+        o.classList.toggle('sel', arr.indexOf(o.getAttribute('data-v')) > -1);
+      });
+    } else {
+      A[nome] = v;
+      Array.prototype.forEach.call(campo.querySelectorAll('.opt'), function(o){ o.classList.remove('sel'); });
+      b.classList.add('sel');
+      if (nome === 'tipo' || nome === 'jaNoMercado') condicionais();
+    }
+    campo.classList.remove('erro');
+  });
+
+  ['localizacao','nome','tel','email','motivo','tempoNoMercado'].forEach(function(id){
+    var el = document.getElementById(id);
+    el.addEventListener('input',  function(){ el.closest('.campo').classList.remove('erro'); });
+    el.addEventListener('change', function(){ el.closest('.campo').classList.remove('erro'); });
+  });
+  document.getElementById('consent').addEventListener('change', function(){
+    document.getElementById('c-consent').classList.remove('erro');
+  });
+
+  function condicionais(){
+    var cTip = document.getElementById('c-tipologia');
+    var terr = A.tipo === 'Terreno';
+    cTip.classList.toggle('oculto', terr);
+    if (terr) {
+      A.tipologia = '';
+      Array.prototype.forEach.call(cTip.querySelectorAll('.opt'), function(o){ o.classList.remove('sel'); });
+      cTip.classList.remove('erro');
+    }
+    var cTempo = document.getElementById('c-tempo');
+    var aVenda = A.jaNoMercado && A.jaNoMercado !== 'Não, ainda não';
+    cTempo.classList.toggle('oculto', !aVenda);
+    if (!aVenda) {
+      document.getElementById('tempoNoMercado').value = '';
+      cTempo.classList.remove('erro');
+    }
+  }
+
+  /* ---------- validação ---------- */
+  function falhar(idCampo, msg){
+    var c = document.getElementById(idCampo);
+    if (msg) c.querySelector('.msg').textContent = msg;
+    c.classList.add('erro');
+    return c;
+  }
+  function validar(n){
+    var primeiro = null;
+    function reg(c){ if (!primeiro) primeiro = c; }
+
+    if (n === 1) {
+      if (!A.tipo) reg(falhar('c-tipo'));
+      if (A.tipo !== 'Terreno' && !A.tipologia) reg(falhar('c-tipologia'));
+      var loc = document.getElementById('localizacao').value.trim();
+      if (loc.length < 3) reg(falhar('c-localizacao'));
+      else A.localizacao = loc;
+    }
+    if (n === 2) {
+      if (!A.documentos || !A.documentos.length) reg(falhar('c-documentos'));
+      if (!A.encargos) reg(falhar('c-encargos'));
+    }
+    if (n === 3) {
+      var m = document.getElementById('motivo').value;
+      if (!m) reg(falhar('c-motivo')); else A.motivo = m;
+      if (!A.prazo) reg(falhar('c-prazo'));
+      if (!A.ocupacao) reg(falhar('c-ocupacao'));
+      if (!A.jaNoMercado) reg(falhar('c-mercado'));
+      if (A.jaNoMercado && A.jaNoMercado !== 'Não, ainda não') {
+        var t = document.getElementById('tempoNoMercado').value;
+        if (!t) reg(falhar('c-tempo')); else A.tempoNoMercado = t;
+      } else { A.tempoNoMercado = ''; }
+    }
+    if (n === 4) {
+      var nome = document.getElementById('nome').value.trim().replace(/\s+/g,' ');
+      if (nome.length < 3 || nome.indexOf(' ') === -1) reg(falhar('c-nome','Indique o nome completo (nome e apelido).'));
+      else A.nome = nome;
+
+      var tel = document.getElementById('tel').value.trim();
+      if ((tel.replace(/\D/g,'')).length < 9) reg(falhar('c-tel'));
+      else A.tel = tel;
+
+      var em = document.getElementById('email').value.trim();
+      if (!/^[^\s@]+@[^\s@]+\.[a-zA-Z]{2,}$/.test(em)) reg(falhar('c-email'));
+      else A.email = em;
+
+      if (!document.getElementById('consent').checked) reg(falhar('c-consent'));
+      else A.consentimento = true;
+    }
+
+    if (primeiro) { primeiro.scrollIntoView({ behavior:'smooth', block:'center' }); return false; }
+    return true;
+  }
+
+  document.getElementById('voltar').addEventListener('click', function(){
+    if (passo > 1) mostrarPasso(passo - 1);
+  });
+  document.getElementById('avancar').addEventListener('click', function(){
+    if (!validar(passo)) return;
+    if (passo < 4) mostrarPasso(passo + 1);
+    else finalizar();
+  });
+
+  /* ---------- motor de diagnóstico ---------- */
+  var DOCS = ['Caderneta predial','Certidão permanente do registo','Licença de utilização','Certificado energético'];
+
+  function diagnosticar(){
+    var tem = (A.documentos || []).filter(function(d){ return DOCS.indexOf(d) > -1; });
+    var falta = DOCS.filter(function(d){ return tem.indexOf(d) === -1; });
+
+    var doc = 100;
+    if (falta.indexOf('Caderneta predial') > -1) doc -= 10;
+    if (falta.indexOf('Certidão permanente do registo') > -1) doc -= 10;
+    if (falta.indexOf('Licença de utilização') > -1) doc -= 15;
+    if (falta.indexOf('Certificado energético') > -1) doc -= 25;
+    if ((A.documentos || []).indexOf('Nenhum / não sei') > -1) doc -= 5;
+    if (A.encargos === 'Hipoteca / crédito') doc -= 5;
+    if (A.encargos === 'Penhora / processo') doc -= 30;
+    if (A.encargos === 'Usufruto') doc -= 20;
+    if (A.encargos === 'Não sei') doc -= 10;
+    doc = Math.max(0, Math.min(100, doc));
+
+    var est = 78;
+    if (A.ocupacao === 'Está vazio') est += 15;
+    if (A.ocupacao === 'Vivo lá') est += 5;
+    if (A.ocupacao === 'Uso ocasional') est += 5;
+    if (A.ocupacao === 'Está arrendado') est -= 30;
+    if (A.tempoNoMercado === '3 a 6 meses') est -= 12;
+    if (A.tempoNoMercado === 'Mais de 6 meses') est -= 22;
+    if (A.prazo === 'Estou só a explorar a ideia') est -= 10;
+    est = Math.max(0, Math.min(100, est));
+
+    var global = Math.round(doc * 0.60 + est * 0.40);
+
+    var tempo, nota;
+    if (global >= 80)      { tempo = '4 a 8 semanas';   nota = 'A sua casa está pronta a ir a mercado.'; }
+    else if (global >= 65) { tempo = '6 a 10 semanas';  nota = 'Está quase: faltam ajustes pontuais.'; }
+    else if (global >= 50) { tempo = '2 a 4 meses';     nota = 'Há pontos a resolver antes de anunciar.'; }
+    else if (global >= 35) { tempo = '4 a 6 meses';     nota = 'Vários travões vão atrasar a venda.'; }
+    else                   { tempo = 'Mais de 6 meses'; nota = 'Sem intervenção, a venda vai arrastar se.'; }
+
+    var travoes = [];
+    if (falta.indexOf('Certificado energético') > -1)
+      travoes.push('Falta o certificado energético: é obrigatório por lei para anunciar o imóvel');
+    if (A.encargos === 'Penhora / processo')
+      travoes.push('Penhora sobre o imóvel: tem de ser levantada antes da escritura');
+    if (A.ocupacao === 'Está arrendado')
+      travoes.push('Imóvel arrendado: reduz o número de compradores e afeta o preço');
+    if (A.encargos === 'Usufruto')
+      travoes.push('Usufruto ativo: o usufrutuário tem de consentir na venda');
+    if (A.tempoNoMercado === 'Mais de 6 meses')
+      travoes.push('Demasiado tempo no mercado: anúncio antigo transmite perceção de problema');
+    if (A.jaNoMercado === 'Sim, em exclusivo')
+      travoes.push('Contrato de exclusividade ativo: só pode mudar de agência no fim do contrato');
+    if (falta.length >= 3)
+      travoes.push('Faltam ' + falta.length + ' documentos: reunir tudo pode levar semanas, comece já');
+
+    return {
+      documentacao: doc, estado: est, global: global,
+      tempo: tempo, nota: nota,
+      travoes: travoes.slice(0,3),
+      docsTem: tem, docsFalta: falta
+    };
+  }
+
+  /* ---------- envio ---------- */
+  function normalizarTel(v){
+    var d = (v||'').replace(/\D/g,'');
+    if(!d) return '';
+    if(d.indexOf('00') === 0) d = d.slice(2);
+    if(d.length === 9) d = PREFIXO_PAIS + d;
+    return '+' + d;
+  }
+
+  function enviarWebhook(tel, first, last, D, eventId){
+    var payload = {
+      name: A.nome, first_name: first, last_name: last, phone: tel, email: A.email,
+
+      timestamp: new Date().toISOString(),
+      origem: NOME_ORIGEM,
+      pagina_url: window.location.href,
+      event_id: eventId,
+      consentimento_rgpd: true,
+
+      imovel_tipo: A.tipo || '',
+      imovel_tipologia: A.tipologia || '',
+      imovel_localizacao: A.localizacao || '',
+      documentos_que_tem: D.docsTem.length ? D.docsTem.join(', ') : 'Nenhum',
+      documentos_em_falta: D.docsFalta.length ? D.docsFalta.join(', ') : 'Nenhum',
+      encargos: A.encargos || '',
+      motivo_venda: A.motivo || '',
+      prazo_venda: A.prazo || '',
+      ocupacao: A.ocupacao || '',
+      ja_no_mercado: A.jaNoMercado || '',
+      tempo_no_mercado: A.tempoNoMercado || 'Não aplicável',
+
+      score_documentacao: D.documentacao,
+      score_estado: D.estado,
+      score_global: D.global,
+      tempo_estimado: D.tempo,
+      travoes: D.travoes.length ? D.travoes.join(' | ') : 'Sem travões identificados',
+
+      raw: A
+    };
+
+    if (!WEBHOOK_ATIVO) { console.log('[modo demo] payload do lead:', payload); return; }
+
+    fetch(WEBHOOK_URL, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload),
+      keepalive: true
+    }).catch(function(e){ console.error('Falha no envio do lead:', e); });
+  }
+
+  function finalizar(){
+    if (aEnviar) return;
+    aEnviar = true;
+    var btn = document.getElementById('avancar');
+    btn.disabled = true;
+    btn.textContent = 'A preparar o seu diagnóstico…';
+
+    var D       = diagnosticar();
+    var tel     = normalizarTel(A.tel);
+    var partes  = (A.nome||'').trim().split(/\s+/);
+    var first   = partes[0] || '', last = partes.slice(1).join(' ') || '';
+    var eventId = 'lead-' + Date.now() + '-' + Math.random().toString(36).slice(2,8);
+
+    try {
+      sessionStorage.setItem(CHAVE_UNICA, JSON.stringify({ A:A, D:D, eventId:eventId, ts:Date.now() }));
+      sessionStorage.removeItem(CHAVE_UNICA + '_pv');
+    } catch(e){}
+
+    if (PIXEL_ATIVO && typeof fbq === 'function') {
+      fbq('init', PIXEL_ID, { em: A.email, ph: tel, fn: first, ln: last });
+      fbq('track', 'Lead', {
+        content_name: NOME_ORIGEM,
+        content_category: MARCA
+      }, { eventID: eventId });
+    }
+
+    enviarWebhook(tel, first, last, D, eventId);
+
+    var jaFoi = false;
+    var ir = function(){ if (jaFoi) return; jaFoi = true; window.location.href = 'resultado.html'; };
+    setTimeout(ir, 800);
+    setTimeout(ir, 2500);
+  }
+
+  condicionais();
+  mostrarPasso(1, true);
+})();
+</script>
+</body>
+</html>
